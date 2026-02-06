@@ -1,0 +1,5 @@
+{
+  "name": "ZCFK Songbook",
+  "description": "An offline mobile application designed to store and display song and document content in a clean, readable, and user-friendly way. Supports multiple books, smooth navigation, and fast search, with all data stored locally.",
+  "requestFramePermissions": []
+}
